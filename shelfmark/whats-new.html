@@ -5,18 +5,326 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What's new | Shelfmark</title>
 <meta name="description" content="What each version of the Shelfmark Chrome extension added, improved or fixed.">
-<link rel="icon" type="image/png" href="icon128.png">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <div class="wrap">
 
 <header>
-    <a class="brand" href="../"><img class="brand-logo" src="logo.svg" alt="" width="24" height="24"><strong>Tech Gems Lab</strong> <span>Shelfmark</span></a>
+    <a class="brand" href="../"><strong>Tech Gems Lab</strong> <span>Shelfmark</span></a>
 </header>
 
 <h1>What's new in Shelfmark</h1>
 <p class="lede">What each version of the extension added, improved or fixed, newest first. New versions reach the Chrome Web Store a few at a time, and Chrome installs them by itself.</p>
+
+<h2>December 2026</h2>
+<p class="section-note">Versions 0.8.0 to 1.0.0</p>
+
+<article class="card" id="v1-0-0">
+    <p class="card-title"><a href="#v1-0-0">Version 1.0.0</a></p>
+    <h3>Improved</h3>
+    <ul>
+        <li>Save2Notion is now called Shelfmark. Your connection, forms, settings and History stay exactly as they were.</li>
+        <li>A new icon: a white S made of three shelves.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-24-1">
+    <p class="card-title"><a href="#v0-24-1">Version 0.24.1</a></p>
+    <h3>Fixed</h3>
+    <ul>
+        <li>Wikipedia articles with picture galleries, such as &quot;Crab&quot;, save in full again, each picture with its caption.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-24-0">
+    <p class="card-title"><a href="#v0-24-0">Version 0.24.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>A History button at the top of the save form lists the pages you saved on this computer, newest first and grouped by day, with a search field: click one to open it in Notion, or hover it to open the original web page or remove it from the list. Clear History empties it.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-23-1">
+    <p class="card-title"><a href="#v0-23-1">Version 0.23.1</a></p>
+    <h3>Improved</h3>
+    <ul>
+        <li>Shelfmark now uses the latest version of Notion's connection, so saving keeps working as Notion retires the old one.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-23-0">
+    <p class="card-title"><a href="#v0-23-0">Version 0.23.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>Save conversations from DeepSeek, Microsoft Copilot and Le Chat, and links shared from them, just like ChatGPT, Claude and the others.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-22-0">
+    <p class="card-title"><a href="#v0-22-0">Version 0.22.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>Formulas in articles, on Wikipedia, arXiv and sites using KaTeX or MathJax, become Notion equations, also inside tables: σ² instead of &quot;σ2&quot;. A formula Notion cannot show stays as its text instead of disappearing, in PDF text too, and long pages full of formulas keep their layout to the end.</li>
+        <li>In saved articles, citations such as &quot;[1]&quot;, &quot;Cover &amp; Thomas 2006&quot; or &quot;§ History&quot; link to the matching reference or section of the saved page, as in PDF text, long pages too; a citation such as &quot;Pearson (1905, p. 189)&quot; links as a whole. On arXiv papers, &quot;Figure 1&quot; and &quot;Table 1&quot; link to the figure and the table.</li>
+        <li>Footnotes in articles (notes on Wikipedia, footnotes on blogs and arXiv papers) appear as a grey paragraph at the end of the section that refers to them, as in PDF text, with their mark kept in the text. The list of notes at the bottom goes.</li>
+        <li>The box of key facts at the top of Wikipedia articles comes right after the title: its pictures with their captions, then its facts as a two-column table, section titles in bold on grey.</li>
+        <li>Pictures inside tables are no longer lost: each one follows the table with a caption from its row (without its reference numbers), and the table links to it as &quot;Image 1&quot;, &quot;Image 2&quot;… A table made only of pictures becomes the pictures themselves, while small icons such as flags stay out.</li>
+    </ul>
+    <h3>Improved</h3>
+    <ul>
+        <li>Saved articles start with their own title as a large heading, without the site's name after it, and their sections keep a clean order of heading sizes.</li>
+        <li>PDF text uses the same headings as articles: the paper title on top, its sections below it.</li>
+        <li>Image and table captions appear under the image or table in grey italics, with their bold words, in articles and in PDF text alike.</li>
+        <li>Small images in articles keep their size on the page, centred, instead of being stretched across the page; they are saved at the best resolution the site offers.</li>
+        <li>Lines such as &quot;Main article: …&quot; or &quot;See also: …&quot; under a heading stay, in grey italics, with their link.</li>
+        <li>Reference lists no longer carry the little arrows that led back to the website.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+        <li>Wikipedia articles keep all their section titles, without the &quot;[edit]&quot; links.</li>
+        <li>Tables of Wikipedia lists, sections titled &quot;Related …&quot; and figures drawn as SVG on arXiv are no longer lost.</li>
+        <li>On arXiv papers, all the authors are kept, the abstract is a section, lists no longer show two bullets and captions are bold only in their title.</li>
+        <li>Tables of arXiv papers are no longer lost, and a small table set inside a table cell shows as its text instead of an empty cell.</li>
+        <li>Saved articles leave out the page's clutter: link symbols next to headings, &quot;back to top&quot; links, share buttons and newsletter or related-article boxes, and on Wikipedia the navigation boxes, maintenance notices, coordinates and &quot;[citation needed]&quot; tags.</li>
+        <li>Tables with merged cells keep their columns lined up, and table captions written only for screen readers no longer show under Wikipedia's tables.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-21-0">
+    <p class="card-title"><a href="#v0-21-0">Version 0.21.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>Collapsible sections become closed Notion toggles.</li>
+        <li>Note, tip and warning boxes (on GitHub, MDN and similar sites) become Notion callouts.</li>
+        <li>YouTube and Vimeo videos embedded in an article appear as videos in the saved page.</li>
+    </ul>
+    <h3>Improved</h3>
+    <ul>
+        <li>Saved pages use Notion's new page format, so saving keeps working after Notion retires the old one.</li>
+        <li>Underlined and highlighted text keep their style, and words in bold and italic at the same time keep both.</li>
+        <li>Long quotes keep their paragraphs, lists and code inside the quote, and steps of a list keep the text, code and images under them.</li>
+        <li>Level-4 headings and tables with a header column look as on the original page.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-20-1">
+    <p class="card-title"><a href="#v0-20-1">Version 0.20.1</a></p>
+    <h3>Fixed</h3>
+    <ul>
+        <li>Two-column scientific papers with columns close together are read column by column.</li>
+        <li>Titles, authors and section headings of PDFs come out right, and long figure captions stay whole under their image.</li>
+        <li>Reference lists and citation links work again in papers whose references start at the bottom of a column.</li>
+        <li>Plain numbers such as &quot;28.3%&quot; stay normal text instead of becoming equations.</li>
+        <li>Citation links no longer fail in paragraphs that cite many references.</li>
+        <li>Figure images are cut cleanly, with no bits of the text around them and with upright axis titles kept; in two-column papers, a figure as wide as its column is shown at full width.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-20-0">
+    <p class="card-title"><a href="#v0-20-0">Version 0.20.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>After an update with something new, a short line at the top of the save form links to this page.</li>
+        <li>Settings has a &quot;What's new&quot; link next to the version number.</li>
+    </ul>
+    <h3>Improved</h3>
+    <ul>
+        <li>The &quot;Already saved&quot; line in the save form is thinner and can be closed.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-19-0">
+    <p class="card-title"><a href="#v0-19-0">Version 0.19.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>In the text of a saved PDF, mathematics becomes Notion equations, inline or as a numbered block.</li>
+        <li>Algorithms and boxed prompts become code blocks that keep their lines and indents.</li>
+        <li>Notion tables keep the PDF's bold text, grey text and grey rows, and long rules between paragraphs become dividers.</li>
+        <li>Citations such as &quot;[Hong et al., 2025]&quot; link to their entry in the references, like numbered ones.</li>
+        <li>Text selected in a PDF can be saved from the right-click menu, with Content already set to Selected text.</li>
+    </ul>
+    <h3>Improved</h3>
+    <ul>
+        <li>Figure captions are in grey italics, like table captions.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+        <li>Papers with many figures no longer lose some of them while saving.</li>
+        <li>Authors under the title, references and web addresses come out whole and in the right order.</li>
+        <li>Some tables are no longer saved as images, figures no longer include a line of the text above, and code no longer shows spaces between letters.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-18-0">
+    <p class="card-title"><a href="#v0-18-0">Version 0.18.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>In the text of a saved PDF, &quot;Figure 3&quot; and &quot;Table 2&quot; link to that figure or table in the page.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-17-0">
+    <p class="card-title"><a href="#v0-17-0">Version 0.17.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>In the text of a saved PDF, numbered citations such as &quot;[12]&quot; link to their entry in the references.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-16-1">
+    <p class="card-title"><a href="#v0-16-1">Version 0.16.1</a></p>
+    <h3>Fixed</h3>
+    <ul>
+        <li>The text of scientific papers saved from a PDF reads better: headings, bold words, lists and footnotes come out right.</li>
+        <li>Tables in PDFs become Notion tables more often, with their caption underneath.</li>
+        <li>Tables set beside the text no longer get mixed into it.</li>
+        <li>Figures and pictures without a caption, such as logos, are kept, centred and at the right size.</li>
+        <li>While saving, you see separately when the page icon and cover are uploaded and how many images are left.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-16-0">
+    <p class="card-title"><a href="#v0-16-0">Version 0.16.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>Save the text of the PDF open in the tab into the page, in reading order, with headings, links, figures and tables.</li>
+        <li>Pages in two columns are read column by column.</li>
+        <li>Turn it on with the new &quot;PDF text&quot; option of a form, or choose it for a single save.</li>
+        <li>The PDF is read on your computer and sent only to your Notion workspace.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-15-1">
+    <p class="card-title"><a href="#v0-15-1">Version 0.15.1</a></p>
+    <h3>Fixed</h3>
+    <ul>
+        <li>PDFs open in Chrome's PDF viewer, as on arXiv, are found again, with their site icon.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-15-0">
+    <p class="card-title"><a href="#v0-15-0">Version 0.15.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>Save the PDF open in the tab as a real file in a Files &amp; media property.</li>
+        <li>Choose to leave the PDF out of a single save, and see its name and size before saving.</li>
+        <li>PDFs on your computer can be attached too, once you allow access to file URLs.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-14-0">
+    <p class="card-title"><a href="#v0-14-0">Version 0.14.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>A fixed value now fits its property: pick options, dates, checkboxes and numbers as in Notion.</li>
+        <li>Dates are picked in a date picker like Notion's, with time, time zone and end date.</li>
+    </ul>
+    <h3>Improved</h3>
+    <ul>
+        <li>Long articles and AI conversations can be saved whole, up to Notion's own page size.</li>
+        <li>When Notion's own limits stop a save, the message says so.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+        <li>Very long AI conversations no longer stop with &quot;No reply from the extension&quot;, and you can save what has been read so far.</li>
+        <li>On Chrome's own pages, the save form explains that Chrome doesn't allow saving them.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-13-0">
+    <p class="card-title"><a href="#v0-13-0">Version 0.13.0</a></p>
+    <h3>Improved</h3>
+    <ul>
+        <li>Every option in the form editor's menus explains what it does.</li>
+        <li>&quot;Now (date and time)&quot; is now called &quot;Now&quot;, and &quot;Link only&quot; is now called &quot;Empty page&quot;.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-12-3">
+    <p class="card-title"><a href="#v0-12-3">Version 0.12.3</a></p>
+    <h3>Fixed</h3>
+    <ul>
+        <li>The save form shows an AI conversation's own title, its provider and how many turns it has.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-12-2">
+    <p class="card-title"><a href="#v0-12-2">Version 0.12.2</a></p>
+    <h3>Fixed</h3>
+    <ul>
+        <li>Tables saved to Notion fill the page width.</li>
+        <li>Meta AI conversations keep their bold text and links.</li>
+        <li>Properties added to a Notion database show up without choosing the database again.</li>
+        <li>Flag emoji show as flags on Windows too.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-12-1">
+    <p class="card-title"><a href="#v0-12-1">Version 0.12.1</a></p>
+    <h3>Fixed</h3>
+    <ul>
+        <li>Clicking the toolbar icon opens the save form again instead of an empty box.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-12-0">
+    <p class="card-title"><a href="#v0-12-0">Version 0.12.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>Save AI conversations from ChatGPT, Claude, Gemini, Perplexity, Grok and Meta AI, with your prompts and the answers laid out clearly.</li>
+        <li>Code, tables, formulas, images and cited sources in the answers are kept.</li>
+        <li>Shared conversation links are saved the same way.</li>
+        <li>Append adds only the new turns of a conversation you saved before.</li>
+        <li>Two new values for your properties: the chat provider and the number of turns.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-11-0">
+    <p class="card-title"><a href="#v0-11-0">Version 0.11.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>Give each form an emoji icon, so forms are easy to tell apart.</li>
+        <li>The emoji picker works like Notion's, with search, categories, Random and Recent.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-10-0">
+    <p class="card-title"><a href="#v0-10-0">Version 0.10.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>The save form opens in a panel inside the page, which stays open while you click and copy text from the page.</li>
+        <li>Move the panel by dragging its top bar.</li>
+        <li>If you close the panel during a save, the save goes on and a message tells you how it went.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-9-0">
+    <p class="card-title"><a href="#v0-9-0">Version 0.9.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>The page icon, cover and images of a saved page are uploaded to Notion, so they keep showing even if the site removes them.</li>
+        <li>A new setting limits the time spent uploading images to one minute.</li>
+        <li>While saving, you see how many images are uploaded and about how long is left.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+        <li>LinkedIn profile pictures are found again.</li>
+        <li>Page titles no longer start with unread counters such as &quot;(24)&quot;.</li>
+    </ul>
+</article>
+
+<article class="card" id="v0-8-0">
+    <p class="card-title"><a href="#v0-8-0">Version 0.8.0</a></p>
+    <h3>New</h3>
+    <ul>
+        <li>On LinkedIn, Instagram, Facebook, X, YouTube and GitHub profiles, the profile picture or company logo can become the icon of the saved page.</li>
+    </ul>
+    <h3>Improved</h3>
+    <ul>
+        <li>Each form chooses its page icon: profile picture, website icon or no icon.</li>
+    </ul>
+</article>
 
 <h2>November 2026</h2>
 <p class="section-note">Versions 0.1.0 to 0.7.0</p>
@@ -125,7 +433,7 @@
 <p>Shelfmark is an independent tool, not affiliated with or endorsed by Notion Labs.</p>
 
 <footer>
-    <span>Last updated 29 November 2026</span>
+    <span>Last updated 14 December 2026</span>
     <nav><a href="privacy.html">Privacy policy</a> · <a href="../">All policies</a></nav>
 </footer>
 
